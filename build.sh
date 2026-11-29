@@ -225,7 +225,7 @@ install -m755 verify.sh "$P/opt/exocortex/verify.sh"
   echo "fleet-ssh.sh      sha256 $FLEETSSH_SHA256  (bickford-llama-ranch deploy tooling; that repo has no GitHub remote — every copy verified byte-identical under this hash)"
   echo "verify.sh    sha256 $(sha256sum "$P/opt/exocortex/verify.sh" | awk '{print $1}')"
   echo
-  echo "BASE IMAGE PACKAGES (base + python3, from /lib/apk/db/installed at probe time)"
+  echo "BASE IMAGE PACKAGES (base + python3 + musl-dev, from /lib/apk/db/installed at probe time)"
   cat "$B/base-packages.txt"
 } > "$P/opt/exocortex/MANIFEST.txt"
 cat "$P/opt/exocortex/MANIFEST.txt"

@@ -1,0 +1,14 @@
+[Unit]
+Description=Phext fast loop — inbox reply scan + Nova Wiki watch (metadata only)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /home/wbic16/phext-fastloop/phext_fastloop.py
+Restart=always
+RestartSec=5
+User=wbic16
+
+[Install]
+WantedBy=multi-user.target
